@@ -1,6 +1,8 @@
 ## Prerequisites
 To follow this workshop, you need to set up a few tools and ensure your environment is ready for the tasks. The instructions below cover both Windows and macOS systems.
 
+***
+
 1. GitHub Account and GitHub Actions usage => at least 100 minutes
 Sign Up / Log In:
 Ensure you have an active [GitHub](https://github.com/) account.
